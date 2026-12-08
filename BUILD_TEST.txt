@@ -1,0 +1,6 @@
+Original C++ source compile test
+Command: g++ -std=c++17 -O2 -Wall -Wextra main.cpp -o dna_analyzer_test
+Exit code: 0
+Compiler output:
+
+
