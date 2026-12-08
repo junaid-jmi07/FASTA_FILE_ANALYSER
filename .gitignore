@@ -1,0 +1,20 @@
+
+# Compiled executables
+*.exe
+*.out
+dna_analyzer
+dna_analyzer.exe
+
+# Generated analysis reports
+dna_report_*.csv
+dna_report_*.html
+dna_report_*.pdf
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
